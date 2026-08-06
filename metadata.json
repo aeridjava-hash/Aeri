@@ -1,0 +1,8 @@
+{
+  "name": "Remix Sistem Pencatatan Temuan Supervisi",
+  "description": "Aplikasi pencatatan temuan harian kesalahan, kebaikan, dan kejadian oleh supervisi dengan fitur klarifikasi staf dan tanggapan supervisi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
